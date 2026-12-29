@@ -1,0 +1,74 @@
+.fiscal-demo{display:grid;grid-template-columns:1fr 1.08fr;gap:32px 5%;align-items:center;margin-bottom:76px}
+.demo-copy,.demo-frame{min-width:0}
+.demo-copy h2{font-size:clamp(38px,4vw,57px)}
+.demo-options{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 24px}
+.demo-options button{display:inline-flex;gap:7px;align-items:center;justify-content:center;padding:8px 15px;border-radius:26px;border:1px solid #c1d1d9;font-size:15px;font-weight:630}
+.demo-options button:hover{border-color:var(--ink)}
+.demo-options button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.demo-info{min-height:9.2em}
+.demo-info p{margin-top:12px;color:var(--text)}
+.demo-copy .more{color:#095c89;margin-top:9px}
+.demo-frame{padding:clamp(20px,3.3vw,48px);border-radius:30px;background:linear-gradient(140deg,#edf3f6,#d7e6ee);display:grid;align-items:center}
+.mini-screen{border-radius:19px;background:white;box-shadow:0 18px 36px #00273c1a;overflow:hidden;font-size:15px;font-variant-numeric:tabular-nums}
+.mini-bar,.mini-title,.meter-labels,.credit-line,.sample-file,.sample-rows div,.connection{display:flex;align-items:center;gap:10px}
+.mini-bar{background:#00273d;color:white;font-size:16px;font-weight:700;padding:16px 23px}
+.mini-bar span{margin-left:auto;padding:3px 10px;border-radius:30px;background:#ffffff1f;font-size:12px;letter-spacing:.02em}
+.mini-inner{padding:clamp(17px,2vw,30px);animation:appear .25s;min-height:344px}
+.mini-title{justify-content:space-between;flex-wrap:wrap;margin-bottom:21px}
+.mini-title b{letter-spacing:-.035em;font-size:22px}
+.mini-title span,.sample-file small{font-size:13px;color:var(--text)}
+.balance,.sample-file{background:#f3f6f8;border-radius:13px;padding:16px;margin-bottom:14px}
+.balance p{font-size:14px;color:var(--text)}
+.balance strong{font-size:29px;letter-spacing:-.04em}
+.meter{background:#ffba06;height:8px;border-radius:12px;overflow:hidden;margin-top:9px}
+.meter i{background:var(--ink);display:block;height:100%}
+.meter-labels{font-size:13px;justify-content:space-between;margin-top:6px}
+.meter-labels span:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:var(--ink)}
+.meter-labels span+span:before{background:#ffba06}
+.credit-line,.sample-rows div{padding-block:11px;justify-content:space-between;flex-wrap:wrap}
+.credit-line+.credit-line,.sample-rows div+div{border-top:1px solid var(--line)}
+.credit-line span,.sample-file span{font-size:12px;padding:4px 9px;line-height:1.25;border-radius:24px;font-weight:640}
+.credit-line .paid{color:#145940;background:#def5eb}
+.credit-line .partial,.review-alert{color:#654300;background:#fff3cc}
+.credit-line strong{min-width:5em;text-align:right}
+.sample-file small{display:block}
+.sample-file span{margin-left:auto;color:#14516b;background:#dcebf3}
+.sample-rows dd{font-weight:700}
+.review-alert{border-radius:12px;font-size:14px;padding:12px 14px;margin-top:10px}
+.connection{font-size:15px;color:var(--text);grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;gap:16px}
+.connection b,.connection svg{color:var(--ink)}
+@media(max-width:1050px){
+ .demo-options button{padding:8px 12px;font-size:14px}
+ .demo-options button svg{display:none}
+ .mini-title b{font-size:20px}
+ .demo-frame{padding:22px}
+}
+@media(max-width:900px){
+ .fiscal-demo{grid-template-columns:1fr;margin-bottom:52px;gap:23px}
+ .demo-info{min-height:auto}
+ .demo-frame{padding:6%}
+ .mini-inner{min-height:350px}
+}
+@media(max-width:530px){
+ .demo-options button{flex:1;padding:7px 6px;font-size:13px;line-height:1.15}
+ .demo-frame{padding:12px;border-radius:24px}
+ .mini-inner{padding:16px 13px;min-height:334px}
+ .mini-bar{padding:13px;font-size:14px}
+ .mini-title{gap:3px 9px;margin-bottom:12px}
+ .mini-screen{font-size:13px}
+ .balance{padding:11px}
+ .balance strong{font-size:24px}
+ .credit-line{gap:6px}
+ .credit-line span{font-size:11px;padding:4px 6px}
+ .meter-labels{font-size:11px;gap:4px}
+ .connection{align-items:flex-start;gap:10px}
+ .connection svg{width:17px}
+}
+@media(max-width:385px){
+ .credit-line{display:grid;grid-template-columns:1fr auto}
+ .credit-line strong{grid-column:2;grid-row:1/3}
+ .credit-line span{justify-self:start}
+ .mini-inner{min-height:375px}
+ .demo-options{gap:4px}
+ .demo-options button{font-size:12px}
+}

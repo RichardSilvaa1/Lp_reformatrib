@@ -1,0 +1,12 @@
+{
+  "name":"tributaria-no-preco",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "dev":"vite",
+    "build":"vite build && vite build --ssr src/render.jsx --outDir .ssr && node scripts/export.mjs",
+    "preview":"vite preview"
+  },
+  "dependencies":{"react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^0.562.0"},
+  "devDependencies":{"@tailwindcss/vite":"^4.1.18","@vitejs/plugin-react":"^5.1.2","tailwindcss":"^4.1.18","vite":"^7.3.0"}
+}

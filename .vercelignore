@@ -1,0 +1,12 @@
+qa*.png
+*.zip
+PUBLICAR.md
+node_modules
+.ssr
+dist
+arquivo-v1
+.git
+
+ESTRATEGIA.md
+qa*.webp
+dist-check.tar

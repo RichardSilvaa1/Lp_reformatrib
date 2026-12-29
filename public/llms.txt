@@ -1,0 +1,27 @@
+# Tributária no Preço
+
+> Sistema online brasileiro de formação de preço de venda para empresas e contadores. Ajuda a comparar o custo de compra, os impostos, a margem e o preço de cada item hoje e em 2027.
+
+## Produto e planos
+
+- [Página do sistema](https://www.tributarianopreco.com.br/): como comparar custos e preços na reforma tributária.
+- [Calculadora de preço de venda](https://www.tributarianopreco.com.br/#calculadora): sem cadastro. Não apura CBS, IBS nem créditos.
+- [Teste sem cartão e sem prazo](https://www.tributarianopreco.com.br/#teste) com 1 nota de compra em XML, até 5 produtos, 1 empresa e 1 pessoa. A assinatura depende de confirmação.
+- [Básico](https://www.tributarianopreco.com.br/#plano-basico) por R$ 49,90 por mês. Inclui 500 produtos, 1 empresa, 1 pessoa e 10 notas de compra em XML por mês. Inclui calculadora, biblioteca, calendário, simulações salvas, comparação de fornecedores e relatórios de custo, margem e lucro.
+- [Profissional](https://www.tributarianopreco.com.br/#plano-profissional) por R$ 99,90 por mês. Inclui 1.000 produtos, 5 empresas, 2 pessoas e 1.000 notas por mês. Oferece tudo do Básico, notas em ZIP e PDF, importação de planilhas, gestão de créditos de CBS e IBS, simulador até 2033, comparação de cenários e todos os relatórios.
+- [Contador](https://www.tributarianopreco.com.br/#plano-contador) sob consulta. Inclui tudo do Profissional, visão consolidada da carteira e limites personalizados de empresas, pessoas, produtos e notas.
+- [Perguntas frequentes](https://www.tributarianopreco.com.br/#duvidas): limites e recursos do sistema.
+
+## Notas e créditos
+
+Todos os planos aceitam notas de compra em XML. Profissional e Contador também aceitam ZIP e PDF e incluem a gestão de créditos. A consulta de CBS requer conexão ativa e autorização da empresa. O IBS é conferido manualmente. O sistema não comprova quitação de impostos do fornecedor.
+
+## Guias em português do Brasil
+
+- [Como conferir créditos de CBS por nota fiscal](https://www.tributarianopreco.com.br/blog/creditos-cbs-por-nota/)
+- [Base de cálculo da CBS e do IBS no preço de venda](https://www.tributarianopreco.com.br/blog/base-de-calculo-cbs-ibs/)
+
+- [Formação de preço e margem](https://www.tributarianopreco.com.br/blog/preco-de-venda/)
+- [Onde consultar CBS e IBS](https://www.tributarianopreco.com.br/blog/consultar-cbs-ibs/)
+
+As simulações são estimativas. Confirme decisões tributárias com o contador. As datas devem ser conferidas nas fontes oficiais indicadas nas páginas.
